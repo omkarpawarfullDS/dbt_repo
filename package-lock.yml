@@ -1,0 +1,11 @@
+packages:
+- package: dbt-labs/audit_helper
+  name: audit_helper
+  version: 0.14.0
+- git: https://github.com/dbt-labs/dbt-codegen.git
+  name: codegen
+  revision: ec19358e76edf09db8ab1a11d69fa3140c6c08d4
+- package: dbt-labs/dbt_utils
+  name: dbt_utils
+  version: 1.4.2
+sha1_hash: 7db8c3f4622845eaa11950e1a50ec067302a1d35
